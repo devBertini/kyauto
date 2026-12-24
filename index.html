@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KyAuto — Your vehicle, all in one place</title>
-<meta name="description" content="Track fuel, maintenance, costs, documents and smart reminders for your car, motorcycle or truck. 100% on your device.">
+<title>KyAuto · Your vehicle, all in one place</title>
+<meta name="description" content="Track fuel, maintenance, costs, documents and reminders for your car, motorcycle or truck, on your own iPhone.">
 <style>
   :root{--amber:#FF8820;--blue:#5858C0;--ink:#0E0E12;--text:#1d1d22;--muted:#6b6b73;--bg:#f6f6f9;--line:#e6e6ec}
   *{box-sizing:border-box}
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6}
-  a{color:var(--amber);text-decoration:none}a:hover{text-decoration:underline}
+  a{color:#b35e10;text-decoration:none}a:hover{text-decoration:underline}
   .hero{background:linear-gradient(135deg,var(--blue),var(--amber));color:#fff;padding:64px 20px 56px;text-align:center}
   .brand{display:inline-flex;align-items:center;gap:12px;font-weight:800;font-size:30px}
   .brand svg{width:40px;height:40px}
@@ -45,13 +45,13 @@
 
   <span class="lang" id="hero-en">
     <h1>Your vehicle, all in one place</h1>
-    <p>Fuel, maintenance, costs, documents and smart reminders for your car, motorcycle or truck — 100% on your device.</p>
-    <div class="priv">No accounts · No cloud · No tracking</div>
+    <p>Fuel, maintenance, costs, documents and reminders for your car, motorcycle or truck, on your own iPhone.</p>
+    <div class="priv">No account · No server of ours · No tracking</div>
   </span>
   <span class="lang" id="hero-pt" hidden>
     <h1>Seu veículo, tudo num só lugar</h1>
-    <p>Combustível, manutenção, gastos, documentos e lembretes inteligentes para seu carro, moto ou caminhão — 100% no seu aparelho.</p>
-    <div class="priv">Sem contas · Sem nuvem · Sem rastreamento</div>
+    <p>Combustível, manutenção, gastos, documentos e lembretes para seu carro, moto ou caminhão, no seu próprio iPhone.</p>
+    <div class="priv">Sem conta · Sem servidor nosso · Sem rastreamento</div>
   </span>
 
   <div class="toggle">
@@ -64,13 +64,15 @@
   <!-- ENGLISH -->
   <section class="lang" id="lang-en">
     <div class="grid">
-      <div class="card"><div class="ico">⛽</div><h3>Fuel &amp; consumption</h3><p>Log fuel-ups and get automatic average consumption and cost per distance.</p></div>
-      <div class="card"><div class="ico">🔧</div><h3>Maintenance</h3><p>Oil, filters, brakes, tires and services — attach the invoice or quote.</p></div>
-      <div class="card"><div class="ico">🔔</div><h3>Smart reminders</h3><p>By date and by odometer — never miss vehicle tax, licensing or an oil change.</p></div>
-      <div class="card"><div class="ico">📄</div><h3>Documents</h3><p>Keep registration, insurance, contracts and photos encrypted on device.</p></div>
-      <div class="card"><div class="ico">📊</div><h3>Reports</h3><p>12-month spending, category breakdown and a cost forecast. Export to PDF.</p></div>
-      <div class="card"><div class="ico">🏦</div><h3>Car loan</h3><p>The contract, fees, interest and APR, the full installment schedule, the balance at present value and an early-settlement quote.</p></div>
-      <div class="card"><div class="ico">🔒</div><h3>Private by design</h3><p>Everything stays on your iPhone, encrypted. Nothing leaves unless you export it.</p></div>
+      <div class="card"><div class="ico">🔧</div><h3>Maintenance plan</h3><p>Typical intervals for your vehicle and engine, by distance and by time, with what is overdue and what is due soon.</p></div>
+      <div class="card"><div class="ico">⛽</div><h3>Fuel and charging</h3><p>Consumption and cost per distance from your own fill-ups, your stations compared, receipts read by the camera.</p></div>
+      <div class="card"><div class="ico">🔔</div><h3>Reminders</h3><p>By date and by odometer: vehicle tax, licensing, insurance, driver's license, services.</p></div>
+      <div class="card"><div class="ico">🏦</div><h3>Money</h3><p>The car loan with its installments and an early-settlement estimate, expenses, and what the vehicle costs to own.</p></div>
+      <div class="card"><div class="ico">📄</div><h3>Documents</h3><p>Registration, insurance, contracts and photos, encrypted on the device.</p></div>
+      <div class="card"><div class="ico">🧭</div><h3>Work and Trips</h3><p>Earnings against the vehicle's costs, and drives recorded by location with a reimbursement figure.</p></div>
+      <div class="card"><div class="ico">🚗</div><h3>CarPlay</h3><p>The next service, the odometer at the end of a drive and a quick fill-up on the car's screen.</p></div>
+      <div class="card"><div class="ico">💬</div><h3>Assistant</h3><p>Ask about your own records. The answer is written on the iPhone, on models that run Apple Intelligence, with iOS 26 or later.</p></div>
+      <div class="card"><div class="ico">🔒</div><h3>Private by design</h3><p>No account, no server of ours, no tracking. Your records are on your iPhone and go where you send them.</p></div>
     </div>
 
     <h2 class="center">Free &amp; Pro</h2>
@@ -78,37 +80,44 @@
       <div class="plan">
         <h3>Free</h3>
         <ul>
-          <li>Full dashboard</li>
-          <li>1 vehicle</li>
-          <li>20 maintenance records</li>
-          <li>30 fuel-ups · 5 documents</li>
+          <li>1 vehicle, 30 fill-ups, 5 documents</li>
+          <li>Unlimited services, expenses and reminders</li>
+          <li>Maintenance plan</li>
           <li>Full car-loan tracking</li>
-          <li>Backup &amp; restore</li>
+          <li>Year in review</li>
+          <li>Backup and restore</li>
+          <li>Import from Drivvo and Fuelio, within the free plan's limits</li>
         </ul>
       </div>
       <div class="plan pro">
         <h3>Pro</h3>
         <ul>
-          <li>Unlimited vehicles, history &amp; documents</li>
-          <li>Reports, forecast &amp; PDF export</li>
-          <li>Multiple drivers, CSV export &amp; import</li>
+          <li>Unlimited vehicles, fill-ups and documents</li>
+          <li>Reports and cost of ownership</li>
+          <li>PDF export, CSV export and import of your own fill-up spreadsheet (CSV)</li>
+          <li>Multiple drivers</li>
+          <li>Work and Trips</li>
+          <li>Assistant</li>
+          <li>Sync with a nearby iPhone</li>
         </ul>
       </div>
     </div>
-
+    <p class="center">KyAuto assists you and gives estimates; it does not replace the manual, a mechanic or the authorities.</p>
     <p class="center"><a href="./privacy/">Privacy Policy</a> · <a href="./support/">Support</a> · <a href="./terms/">Terms</a></p>
   </section>
 
   <!-- PORTUGUÊS -->
   <section class="lang" id="lang-pt" hidden>
     <div class="grid">
-      <div class="card"><div class="ico">⛽</div><h3>Combustível e consumo</h3><p>Registre abastecimentos e veja consumo médio e custo por distância automaticamente.</p></div>
-      <div class="card"><div class="ico">🔧</div><h3>Manutenção</h3><p>Óleo, filtros, freios, pneus e serviços — anexe a nota ou o orçamento.</p></div>
-      <div class="card"><div class="ico">🔔</div><h3>Lembretes inteligentes</h3><p>Por data e por hodômetro — nunca perca IPVA, licenciamento ou troca de óleo.</p></div>
-      <div class="card"><div class="ico">📄</div><h3>Documentos</h3><p>Mantenha CRLV, seguro, contratos e fotos criptografados no aparelho.</p></div>
-      <div class="card"><div class="ico">📊</div><h3>Relatórios</h3><p>Gastos de 12 meses, detalhamento por categoria e previsão de custo. Exporte em PDF.</p></div>
-      <div class="card"><div class="ico">🏦</div><h3>Financiamento</h3><p>Contrato, tarifas, IOF, juros e CET, carnê de parcelas, saldo devedor a valor presente e simulação de quitação antecipada.</p></div>
-      <div class="card"><div class="ico">🔒</div><h3>Privado por princípio</h3><p>Tudo fica no seu iPhone, criptografado. Nada sai a não ser que você exporte.</p></div>
+      <div class="card"><div class="ico">🔧</div><h3>Plano de manutenção</h3><p>Intervalos típicos para o seu veículo e motor, por quilometragem e por tempo, com o que está atrasado e o que vence em breve.</p></div>
+      <div class="card"><div class="ico">⛽</div><h3>Abastecimento e recarga</h3><p>Consumo e custo por quilômetro a partir dos seus abastecimentos, os seus postos comparados, cupom lido pela câmera.</p></div>
+      <div class="card"><div class="ico">🔔</div><h3>Lembretes</h3><p>Por data e por quilometragem: IPVA, licenciamento, seguro, CNH, manutenções.</p></div>
+      <div class="card"><div class="ico">🏦</div><h3>Dinheiro</h3><p>O financiamento com o carnê e a estimativa de quitação antecipada, os gastos e quanto custa ter o veículo.</p></div>
+      <div class="card"><div class="ico">📄</div><h3>Documentos</h3><p>CRLV, seguro, contratos e fotos, criptografados no aparelho.</p></div>
+      <div class="card"><div class="ico">🧭</div><h3>Trabalho e Viagens</h3><p>Ganhos contra os custos do veículo, e viagens gravadas pela localização com o valor de reembolso.</p></div>
+      <div class="card"><div class="ico">🚗</div><h3>CarPlay</h3><p>A próxima manutenção, o hodômetro ao fim do trajeto e o abastecimento rápido na tela do carro.</p></div>
+      <div class="card"><div class="ico">💬</div><h3>Assistente</h3><p>Pergunte sobre os seus registros. A resposta é escrita no iPhone, nos modelos com Apple Intelligence, com iOS 26 ou posterior.</p></div>
+      <div class="card"><div class="ico">🔒</div><h3>Privado por princípio</h3><p>Sem conta, sem servidor nosso, sem rastreamento. Os seus registros ficam no seu iPhone e vão para onde você enviar.</p></div>
     </div>
 
     <h2 class="center">Grátis e Pro</h2>
@@ -116,24 +125,29 @@
       <div class="plan">
         <h3>Grátis</h3>
         <ul>
-          <li>Dashboard completo</li>
-          <li>1 veículo</li>
-          <li>20 manutenções</li>
-          <li>30 abastecimentos · 5 documentos</li>
-          <li>Financiamento completo</li>
+          <li>1 veículo, 30 abastecimentos, 5 documentos</li>
+          <li>Manutenções, gastos e lembretes ilimitados</li>
+          <li>Plano de manutenção</li>
+          <li>Acompanhamento completo do financiamento</li>
+          <li>Retrospectiva do ano</li>
           <li>Backup e restauração</li>
+          <li>Importação do Drivvo e do Fuelio, dentro dos limites do plano gratuito</li>
         </ul>
       </div>
       <div class="plan pro">
         <h3>Pro</h3>
         <ul>
-          <li>Veículos, histórico e documentos ilimitados</li>
-          <li>Relatórios, previsão e exportação em PDF</li>
-          <li>Múltiplos condutores, exportação e importação CSV</li>
+          <li>Veículos, abastecimentos e documentos ilimitados</li>
+          <li>Relatórios e custo total do veículo</li>
+          <li>Exportação em PDF, exportação em CSV e importação da sua própria planilha de abastecimentos (CSV)</li>
+          <li>Múltiplos condutores</li>
+          <li>Trabalho e Viagens</li>
+          <li>Assistente</li>
+          <li>Sincronização com um iPhone por perto</li>
         </ul>
       </div>
     </div>
-
+    <p class="center">O KyAuto auxilia e dá estimativas; não substitui o manual, um mecânico nem os órgãos públicos.</p>
     <p class="center"><a href="./privacy/">Política de Privacidade</a> · <a href="./support/">Suporte</a> · <a href="./terms/">Termos</a></p>
   </section>
 </div>

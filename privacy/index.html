@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KyAuto — Privacy Policy</title>
-<meta name="description" content="KyAuto privacy policy. 100% offline, no accounts, no tracking, no data collection.">
+<title>KyAuto · Privacy Policy</title>
+<meta name="description" content="KyAuto privacy policy. No accounts, no server of ours, no tracking, no data collection.">
 <style>
   :root{
     --amber:#FF8820; --blue:#5858C0; --ink:#0E0E12; --card:#17171d;
@@ -13,14 +13,14 @@
   *{box-sizing:border-box}
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     color:var(--text);background:var(--bg);line-height:1.6}
-  a{color:var(--amber);text-decoration:none}
+  a{color:#b35e10;text-decoration:none}
   a:hover{text-decoration:underline}
   .hero{background:linear-gradient(135deg,var(--blue),var(--amber));color:#fff;padding:48px 20px 40px}
   .wrap{max-width:760px;margin:0 auto;padding:0 20px}
   .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:26px}
   .brand svg{width:34px;height:34px}
   .hero h1{margin:18px 0 6px;font-size:30px;font-weight:800}
-  .hero p{margin:0;opacity:.92}
+  .hero p{margin:0;color:#fff;opacity:.92}
   main{max-width:760px;margin:-22px auto 60px;background:#fff;border:1px solid var(--line);
     border-radius:18px;padding:28px 28px 8px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
   .toggle{display:flex;gap:8px;margin:0 0 18px}
@@ -46,8 +46,14 @@
       <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11h.5A1.5 1.5 0 0 1 21 12.5V17a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H6v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4.5A1.5 1.5 0 0 1 4.5 11H5zm2.2 0h9.6l-1-3H8.2l-1 3zM7 14.5A1.25 1.25 0 1 0 7 12a1.25 1.25 0 0 0 0 2.5zm10 0A1.25 1.25 0 1 0 17 12a1.25 1.25 0 0 0 0 2.5z"/></svg>
       KyAuto
     </div>
-    <h1>Privacy Policy</h1>
-    <p>Your vehicle, 100% on your device.</p>
+    <div class="lang" id="hero-en">
+      <h1>Privacy Policy</h1>
+      <p>Your records are yours, on your iPhone.</p>
+    </div>
+    <div class="lang" id="hero-pt" hidden>
+      <h1>Política de Privacidade</h1>
+      <p>Os seus registros são seus, no seu iPhone.</p>
+    </div>
   </div>
 </header>
 
@@ -59,85 +65,90 @@
 
   <!-- ENGLISH -->
   <section class="lang" id="lang-en">
-    <span class="badge">Data Not Collected</span>
-    <p>KyAuto does not collect, transmit, or share any personal data. Everything you enter
-       (vehicles, fuel logs, maintenance, costs, documents and reminders) is stored only on your
-       device, encrypted.</p>
+<span class="badge">Data Not Collected</span>
+    <p>KyAuto's developer collects no data about you. What you record (vehicles, fill-ups, services, expenses, documents, reminders, earnings and trips) stays on your iPhone, in the app's database, protected by the device's encryption.</p>
 
     <h2>What we collect</h2>
-    <p><strong>Nothing.</strong> We use no accounts, no servers, no cloud of our own, no analytics,
-       and no tracking. There is no advertising identifier (IDFA), and the app does not ask to track
-       you across other apps or websites.</p>
+    <p>Nothing. We use no accounts, no servers of our own, no analytics and no tracking. There is no advertising identifier (IDFA).</p>
 
-    <h2>Where your data lives</h2>
+    <h2>What leaves your iPhone, and only through what you do</h2>
     <ul>
-      <li>Your records are stored locally with SwiftData and encrypted with iOS file protection.</li>
-      <li>Document files (registration, insurance, photos, invoices) are encrypted on disk
-          (<em>complete file protection</em>).</li>
-      <li>Nothing leaves your iPhone unless <strong>you</strong> choose to export it.</li>
+      <li><b>Backups and files you share.</b> A backup, PDF, spreadsheet or year in review card is created on the device and goes where you send it. From there it follows the rules of the app, service or person that receives it.</li>
+      <li><b>Sync with a nearby iPhone.</b> Your records go directly from one of your iPhones to another, over the local network or Wi-Fi between the two, encrypted with the code you type. Nothing goes through a server and nothing reaches us.</li>
+      <li><b>The iPhone's own backup.</b> If you back up the whole iPhone, to iCloud or a computer, the app's data goes with it. That backup is yours and follows Apple's rules.</li>
+      <li><b>Calendar.</b> A date you copy to Calendar follows your Calendar account.</li>
     </ul>
 
-    <h2>Backup &amp; export</h2>
-    <p>When you export a backup, a PDF report, or a document, the file is created on your device and
-       saved only where you choose (for example, the Files app or iCloud Drive). That storage is
-       controlled by you and by Apple — not by us.</p>
+    <h2>What loads from outside</h2>
+    <ul>
+      <li><b>Maps.</b> The map of a trip is drawn by Apple Maps, which receives the area shown on the screen.</li>
+      <li><b>FIPE's website (Brazil).</b> The FIPE button opens the official site inside the app. KyAuto sends it nothing and does not see what you look up there; the site follows its own terms and privacy policy.</li>
+    </ul>
+
+    <h2>What stays on your iPhone</h2>
+    <ul>
+      <li><b>Location.</b> Read only between the Start and Stop you tap on a trip. The route and the distance stay on your iPhone, and in the backups and syncs you make.</li>
+      <li><b>Camera and photos.</b> Receipts, the pump and the dashboard are read on the device.</li>
+      <li><b>Assistant.</b> Questions are answered on the iPhone itself by Apple's on-device model; neither the questions nor your records are sent.</li>
+    </ul>
 
     <h2>Purchases</h2>
-    <p>In-app purchases and subscriptions are processed by Apple through the App Store. We never
-       receive or store your payment data. Subscriptions are managed in your App Store settings.</p>
+    <p>Processed by Apple through the App Store. We never receive your payment data.</p>
 
     <h2>Children</h2>
-    <p>KyAuto is rated 4+ and does not collect any data from anyone, including children.</p>
+    <p>KyAuto is rated 4+ and collects no data from anyone, children included.</p>
 
     <h2>Changes</h2>
-    <p>If this policy changes, we will update this page and the “last updated” date below.</p>
+    <p>If this policy changes, this page and the date below change with it.</p>
 
     <h2>Contact</h2>
-    <p>Questions? Email <a href="mailto:bertini.b@icloud.com">bertini.b@icloud.com</a>.</p>
+    <p><a href="mailto:bertini.b@icloud.com">bertini.b@icloud.com</a></p>
   </section>
 
   <!-- PORTUGUÊS -->
   <section class="lang" id="lang-pt" hidden>
-    <span class="badge">Dados não coletados</span>
-    <p>O KyAuto não coleta, transmite ou compartilha nenhum dado pessoal. Tudo o que você registra
-       (veículos, abastecimentos, manutenções, custos, documentos e lembretes) fica armazenado
-       exclusivamente no seu aparelho, de forma criptografada.</p>
+<span class="badge">Dados não coletados</span>
+    <p>O desenvolvedor do KyAuto não coleta nenhum dado seu. O que você registra (veículos, abastecimentos, manutenções, gastos, documentos, lembretes, ganhos e viagens) fica no seu iPhone, no banco de dados do app, protegido pela criptografia do aparelho.</p>
 
     <h2>O que coletamos</h2>
-    <p><strong>Nada.</strong> Não usamos contas, servidores, nuvem própria, analytics ou
-       rastreamento. Não há identificador de publicidade (IDFA) e o app não pede para rastrear você
-       em outros apps ou sites.</p>
+    <p>Nada. Não usamos contas, servidores nossos, analytics nem rastreamento. Não há identificador de publicidade (IDFA).</p>
 
-    <h2>Onde seus dados ficam</h2>
+    <h2>O que sai do seu iPhone, e só pelo que você faz</h2>
     <ul>
-      <li>Seus registros ficam no aparelho (SwiftData), criptografados pela proteção de arquivos do iOS.</li>
-      <li>Documentos (CRLV, seguro, fotos, notas fiscais) são criptografados em disco
-          (<em>proteção completa de arquivo</em>).</li>
-      <li>Nada sai do seu iPhone, a não ser que <strong>você</strong> escolha exportar.</li>
+      <li><b>Backups e arquivos que você compartilha.</b> Um backup, PDF, planilha ou cartão da retrospectiva é criado no aparelho e vai para onde você enviar. Dali em diante segue as regras do app, serviço ou pessoa que o recebe.</li>
+      <li><b>Sincronização com um iPhone por perto.</b> Os seus registros vão direto de um iPhone seu para outro, pela rede local ou Wi-Fi entre os dois, cifrados com o código que você digita. Nada passa por servidor e nada chega até nós.</li>
+      <li><b>O backup do próprio iPhone.</b> Se você faz backup do iPhone inteiro, no iCloud ou em um computador, os dados do app vão junto. Esse backup é seu e segue as regras da Apple.</li>
+      <li><b>Calendário.</b> Uma data que você copia para o Calendário segue a conta do seu Calendário.</li>
     </ul>
 
-    <h2>Backup e exportação</h2>
-    <p>Ao exportar um backup, um relatório em PDF ou um documento, o arquivo é gerado no seu aparelho
-       e salvo apenas onde você escolher (por exemplo, o app Arquivos ou o iCloud Drive). Esse
-       armazenamento é controlado por você e pela Apple — não por nós.</p>
+    <h2>O que é carregado de fora</h2>
+    <ul>
+      <li><b>Mapas.</b> O mapa de uma viagem é desenhado pelo Mapas da Apple, que recebe a área mostrada na tela.</li>
+      <li><b>Site da FIPE.</b> O botão da FIPE abre o site oficial dentro do app. O KyAuto não envia nada a ele nem vê o que você consulta lá; o site segue os próprios termos e a própria política de privacidade.</li>
+    </ul>
+
+    <h2>O que fica no seu iPhone</h2>
+    <ul>
+      <li><b>Localização.</b> Lida só entre o Iniciar e o Parar que você toca em uma viagem. A rota e a distância ficam no seu iPhone, e nos backups e sincronizações que você fizer.</li>
+      <li><b>Câmera e fotos.</b> Cupom, bomba e painel são lidos no próprio aparelho.</li>
+      <li><b>Assistente.</b> As perguntas são respondidas no próprio iPhone pelo modelo da Apple que roda no aparelho; nem as perguntas nem os seus registros são enviados.</li>
+    </ul>
 
     <h2>Compras</h2>
-    <p>Compras e assinaturas no app são processadas pela Apple via App Store. Nunca recebemos ou
-       guardamos seus dados de pagamento. As assinaturas são gerenciadas nas configurações da
-       App Store.</p>
+    <p>Processadas pela Apple na App Store. Nunca recebemos seus dados de pagamento.</p>
 
     <h2>Crianças</h2>
     <p>O KyAuto é classificado como 4+ e não coleta dados de ninguém, incluindo crianças.</p>
 
     <h2>Alterações</h2>
-    <p>Se esta política mudar, atualizaremos esta página e a data de “última atualização” abaixo.</p>
+    <p>Se esta política mudar, esta página e a data abaixo mudam junto.</p>
 
     <h2>Contato</h2>
-    <p>Dúvidas? Escreva para <a href="mailto:bertini.b@icloud.com">bertini.b@icloud.com</a>.</p>
+    <p><a href="mailto:bertini.b@icloud.com">bertini.b@icloud.com</a></p>
   </section>
 
   <hr>
-  <p class="muted">Last updated / Última atualização: 2026-06-09 · KyAuto</p>
+  <p class="muted">Last updated / Última atualização: 2026-12-22 · KyAuto</p>
 </main>
 
 <footer>
@@ -146,8 +157,8 @@
 
 <script>
   function setLang(l){
-    document.getElementById('lang-en').hidden = (l!=='en');
-    document.getElementById('lang-pt').hidden = (l!=='pt');
+    document.querySelectorAll('#lang-en,#hero-en').forEach(e=>e.hidden=(l!=='en'));
+    document.querySelectorAll('#lang-pt,#hero-pt').forEach(e=>e.hidden=(l!=='pt'));
     document.getElementById('btn-en').classList.toggle('active', l==='en');
     document.getElementById('btn-pt').classList.toggle('active', l==='pt');
     document.documentElement.lang = l==='pt' ? 'pt-BR' : 'en';

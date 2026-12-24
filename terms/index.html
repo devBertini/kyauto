@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KyAuto — Terms of Use</title>
+<title>KyAuto · Terms of Use</title>
 <meta name="description" content="KyAuto terms of use and subscription terms.">
 <style>
   :root{--amber:#FF8820;--blue:#5858C0;--text:#1d1d22;--muted:#6b6b73;--bg:#f6f6f9;--line:#e6e6ec}
   *{box-sizing:border-box}
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6}
-  a{color:var(--amber);text-decoration:none}a:hover{text-decoration:underline}
+  a{color:#b35e10;text-decoration:none}a:hover{text-decoration:underline}
   .hero{background:linear-gradient(135deg,var(--blue),var(--amber));color:#fff;padding:48px 20px 40px}
   .wrap{max-width:760px;margin:0 auto;padding:0 20px}
   .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:26px}.brand svg{width:34px;height:34px}
-  .hero h1{margin:18px 0 6px;font-size:30px;font-weight:800}.hero p{margin:0;opacity:.92}
+  .hero h1{margin:18px 0 6px;font-size:30px;font-weight:800}.hero p{margin:0;color:#fff;opacity:.92}
   main{max-width:760px;margin:-22px auto 60px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
   .toggle{display:flex;gap:8px;margin:0 0 18px}
   .toggle button{border:1px solid var(--line);background:#fff;color:var(--text);padding:6px 14px;border-radius:999px;font-size:14px;cursor:pointer}
@@ -32,8 +32,14 @@
       <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11h.5A1.5 1.5 0 0 1 21 12.5V17a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H6v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4.5A1.5 1.5 0 0 1 4.5 11H5zm2.2 0h9.6l-1-3H8.2l-1 3zM7 14.5A1.25 1.25 0 1 0 7 12a1.25 1.25 0 0 0 0 2.5zm10 0A1.25 1.25 0 1 0 17 12a1.25 1.25 0 0 0 0 2.5z"/></svg>
       KyAuto
     </div>
-    <h1>Terms of Use</h1>
-    <p>Simple terms for a simple, offline app.</p>
+    <div class="lang" id="hero-en">
+      <h1>Terms of Use</h1>
+      <p>KyAuto assists you. The decisions stay yours.</p>
+    </div>
+    <div class="lang" id="hero-pt" hidden>
+      <h1>Termos de Uso</h1>
+      <p>O KyAuto ajuda você. As decisões continuam sendo suas.</p>
+    </div>
   </div>
 </header>
 
@@ -44,71 +50,101 @@
   </div>
 
   <section class="lang" id="lang-en">
-    <p>By using KyAuto you agree to these terms. The standard Apple Licensed Application End User
-       License Agreement (EULA) also applies:
-       <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">apple.com/legal/.../stdeula</a>.</p>
+    <p>By using KyAuto you agree to these terms. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's standard licensed application agreement (EULA)</a> also applies; where the two differ, these terms prevail for what they cover.</p>
 
-    <h2>The app</h2>
-    <p>KyAuto helps you manage your vehicle locally on your device. It is provided “as is”, for
-       personal use. You are responsible for the accuracy of the data you enter and for keeping your
-       own backups.</p>
+    <h2>What KyAuto is</h2>
+    <p>KyAuto is a personal organizer for your vehicle's records. It helps you keep track. It does not replace your vehicle's manual, a qualified mechanic, a professional inspection, the authorities, your bank, or legal, tax or financial advice.</p>
 
-    <h2>Subscriptions &amp; purchases</h2>
-    <p>KyAuto Pro is available as a monthly or annual auto-renewable subscription, or a one-time
-       lifetime purchase. Subscriptions renew automatically unless canceled at least 24 hours before
-       the end of the current period. Payment is charged to your Apple ID; manage or cancel anytime in
-       your App Store settings. Subscriptions and the lifetime purchase support Family Sharing.</p>
+    <h2>Estimates and suggestions</h2>
+    <p>Maintenance intervals, projected dates, consumption, costs, comparisons, forecasts and values are approximations calculated from typical figures and from what you entered. They can be wrong, incomplete or out of date. Always follow your vehicle's manual and a qualified professional, and check every figure before you rely on it.</p>
+
+    <h2>Reminders</h2>
+    <p>A reminder is a help, not a guarantee. It may not arrive: notifications turned off, a dead battery, a mistyped date, iOS delaying delivery. Deadlines, payments, inspections and maintenance remain your responsibility.</p>
+
+    <h2>Readings, imports and the assistant</h2>
+    <p>Values read from photos or imported from files can be misread: check them before you save. The assistant's answers are written on your iPhone by Apple's on-device model from your records. They can be wrong and are not a diagnosis or professional advice.</p>
+
+    <h2>Location and trips</h2>
+    <p>A trip's distance comes from the phone's location, which can drift or drop out. Whether a trip is personal or work, and any reimbursement or tax use of it, are yours to check.</p>
+
+    <h2>Values and dates from others</h2>
+    <p>In Brazil, vehicle tax (IPVA) and licensing dates come from what each state published and can change. The website of FIPE, the Brazilian price table, opens inside the app under its own terms; you read the value there and type it. KyAuto is not affiliated with, or endorsed by, FIPE, any state or any authority. Check at the source.</p>
+
+    <h2>Your decisions and your safety</h2>
+    <p>You decide what to do with your vehicle and your money, and you answer for the accuracy of what you enter. Never use the app on the iPhone while driving; on the car's screen, use it only when it is safe and the law allows.</p>
+
+    <h2>Your data and your backups</h2>
+    <p>Your records stay on your iPhone and we have no access to them, so we cannot recover them. Keeping backups is up to you. When you sync two iPhones, the newest edit of a record wins and a record deleted on one is deleted on the other. A copy you share leaves KyAuto and follows the rules of whoever receives it.</p>
+
+    <h2>Subscriptions and purchases</h2>
+    <p>KyAuto Pro is available as a monthly or annual auto-renewable subscription, or a one-time lifetime purchase. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. Payment is charged to your Apple Account; manage or cancel anytime in your App Store settings. Refunds are handled by Apple. Subscriptions and the lifetime purchase support Family Sharing.</p>
+
+    <h2>No warranty, and limit of liability</h2>
+    <p>KyAuto is provided "as is" and "as available", without warranties of any kind. To the fullest extent the law allows, its developer is not liable for breakdowns, accidents, fines, fees, interest, missed deadlines, lost data, lost profit or any other loss, damage or cost arising from using, not being able to use, or relying on the app. Nothing here takes away a right that the law of the place where you live does not let you waive.</p>
+
+    <h2>Changes</h2>
+    <p>These terms can change with the app. The date below says when they last did; continuing to use the app means accepting the current text.</p>
 
     <h2>Privacy</h2>
     <p>KyAuto collects no data. See the <a href="../privacy/">Privacy Policy</a>.</p>
-
-    <h2>Liability</h2>
-    <p>KyAuto is a record-keeping tool and is not a substitute for professional vehicle inspection or
-       legal/financial advice. We are not liable for missed deadlines, fines, or losses arising from
-       use of the app.</p>
 
     <h2>Contact</h2>
     <p><a href="mailto:bertini.b@icloud.com">bertini.b@icloud.com</a></p>
   </section>
 
   <section class="lang" id="lang-pt" hidden>
-    <p>Ao usar o KyAuto você concorda com estes termos. Também se aplica a EULA padrão da Apple
-       (Contrato de Licença de Usuário Final):
-       <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">apple.com/legal/.../stdeula</a>.</p>
+    <p>Ao usar o KyAuto você concorda com estes termos. Também se aplica o <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">contrato de licença padrão da Apple (EULA)</a>; onde os dois diferirem, valem estes termos no que eles tratam.</p>
 
-    <h2>O app</h2>
-    <p>O KyAuto ajuda você a gerir seu veículo localmente no aparelho. É fornecido “no estado em que
-       se encontra”, para uso pessoal. Você é responsável pela exatidão dos dados que insere e por
-       manter seus próprios backups.</p>
+    <h2>O que é o KyAuto</h2>
+    <p>O KyAuto é um organizador pessoal dos registros do seu veículo. Ele ajuda você a acompanhar esses registros. Não substitui o manual do veículo, um mecânico qualificado, uma vistoria profissional, os órgãos públicos, o seu banco nem orientação jurídica, tributária ou financeira.</p>
+
+    <h2>Estimativas e sugestões</h2>
+    <p>Intervalos de manutenção, datas previstas, consumo, custos, comparações, previsões e valores são aproximações calculadas a partir de números típicos e do que você digitou. Podem estar errados, incompletos ou desatualizados. Siga sempre o manual do veículo e um profissional qualificado, e confira cada número antes de se basear nele.</p>
+
+    <h2>Lembretes</h2>
+    <p>Um lembrete é uma ajuda, não uma garantia. Ele pode não chegar: notificações desligadas, bateria descarregada, data digitada errada, atraso do iOS na entrega. Prazos, pagamentos, vistorias e manutenções continuam sendo responsabilidade sua.</p>
+
+    <h2>Leituras, importações e o assistente</h2>
+    <p>Valores lidos de fotos ou importados de arquivos podem sair errados: confira antes de salvar. As respostas do assistente são escritas no seu iPhone pelo modelo da Apple que roda no aparelho, a partir dos seus registros. Elas podem estar erradas e não são diagnóstico nem orientação profissional.</p>
+
+    <h2>Localização e viagens</h2>
+    <p>A distância de uma viagem vem da localização do telefone, que pode variar ou falhar. Se a viagem é pessoal ou de trabalho, e qualquer reembolso ou uso fiscal dela, cabe a você conferir.</p>
+
+    <h2>Valores e datas de terceiros</h2>
+    <p>As datas de IPVA e licenciamento vêm do que cada estado publicou e podem mudar. O site da FIPE abre dentro do app sob os próprios termos; você lê o valor lá e digita. O KyAuto não é afiliado nem endossado pela FIPE, por nenhum estado ou órgão público. Confira na fonte.</p>
+
+    <h2>Suas decisões e sua segurança</h2>
+    <p>Você decide o que fazer com o seu veículo e o seu dinheiro, e responde pela exatidão do que digita. Nunca use o app no iPhone enquanto dirige; na tela do carro, use somente quando for seguro e a lei permitir.</p>
+
+    <h2>Seus dados e seus backups</h2>
+    <p>Os seus registros ficam no seu iPhone e não temos acesso a eles, por isso não podemos recuperá-los. Manter backups é com você. Ao sincronizar dois iPhones, vale a edição mais nova de um registro, e um registro apagado em um é apagado no outro. Uma cópia que você compartilha sai do KyAuto e segue as regras de quem a recebe.</p>
 
     <h2>Assinaturas e compras</h2>
-    <p>O KyAuto Pro está disponível como assinatura mensal ou anual com renovação automática, ou compra
-       única vitalícia. As assinaturas renovam automaticamente, salvo cancelamento até 24 horas antes do
-       fim do período atual. A cobrança é feita no seu Apple ID; gerencie ou cancele a qualquer momento
-       nas configurações da App Store. As assinaturas e a compra vitalícia têm Compartilhamento Familiar.</p>
+    <p>O KyAuto Pro está disponível como assinatura mensal ou anual com renovação automática, ou compra única vitalícia. As assinaturas renovam automaticamente, salvo cancelamento até 24 horas antes do fim do período atual. A cobrança é feita na sua Conta Apple; gerencie ou cancele a qualquer momento nos ajustes da App Store. Reembolsos são tratados pela Apple. As assinaturas e a compra vitalícia têm Compartilhamento Familiar.</p>
+
+    <h2>Sem garantia e limite de responsabilidade</h2>
+    <p>O KyAuto é fornecido "no estado em que se encontra" e "conforme disponível", sem garantias de qualquer tipo. Na máxima extensão permitida em lei, o desenvolvedor não responde por panes, acidentes, multas, taxas, juros, prazos perdidos, perda de dados, lucros cessantes nem por qualquer outra perda, dano ou custo decorrente de usar, de não conseguir usar ou de confiar no app. Nada aqui retira um direito que a lei do lugar onde você mora não permite renunciar.</p>
+
+    <h2>Mudanças</h2>
+    <p>Estes termos podem mudar com o app. A data abaixo diz quando mudaram pela última vez; continuar usando o app significa aceitar o texto atual.</p>
 
     <h2>Privacidade</h2>
     <p>O KyAuto não coleta dados. Veja a <a href="../privacy/">Política de Privacidade</a>.</p>
-
-    <h2>Responsabilidade</h2>
-    <p>O KyAuto é uma ferramenta de registro e não substitui inspeção veicular profissional nem
-       aconselhamento jurídico/financeiro. Não nos responsabilizamos por prazos perdidos, multas ou
-       prejuízos decorrentes do uso do app.</p>
 
     <h2>Contato</h2>
     <p><a href="mailto:bertini.b@icloud.com">bertini.b@icloud.com</a></p>
   </section>
 
   <hr>
-  <p class="muted">Last updated / Última atualização: 2026-06-09 · KyAuto</p>
+  <p class="muted">Last updated / Última atualização: 2026-12-22 · KyAuto</p>
 </main>
 
 <footer>© 2026 KyAuto · <a href="../">Home</a> · <a href="../privacy/">Privacy</a> · <a href="../support/">Support</a></footer>
 
 <script>
   function setLang(l){
-    document.getElementById('lang-en').hidden=(l!=='en');
-    document.getElementById('lang-pt').hidden=(l!=='pt');
+    document.querySelectorAll('#lang-en,#hero-en').forEach(e=>e.hidden=(l!=='en'));
+    document.querySelectorAll('#lang-pt,#hero-pt').forEach(e=>e.hidden=(l!=='pt'));
     document.getElementById('btn-en').classList.toggle('active',l==='en');
     document.getElementById('btn-pt').classList.toggle('active',l==='pt');
     document.documentElement.lang=l==='pt'?'pt-BR':'en';

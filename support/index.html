@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KyAuto — Support</title>
+<title>KyAuto · Support</title>
 <meta name="description" content="KyAuto support and FAQ. Contact, subscriptions, backup, privacy.">
 <style>
   :root{--amber:#FF8820;--blue:#5858C0;--text:#1d1d22;--muted:#6b6b73;--bg:#f6f6f9;--line:#e6e6ec}
   *{box-sizing:border-box}
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6}
-  a{color:var(--amber);text-decoration:none}a:hover{text-decoration:underline}
+  a{color:#b35e10;text-decoration:none}a:hover{text-decoration:underline}
   .hero{background:linear-gradient(135deg,var(--blue),var(--amber));color:#fff;padding:48px 20px 40px}
   .wrap{max-width:760px;margin:0 auto;padding:0 20px}
   .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:26px}
   .brand svg{width:34px;height:34px}
-  .hero h1{margin:18px 0 6px;font-size:30px;font-weight:800}.hero p{margin:0;opacity:.92}
+  .hero h1{margin:18px 0 6px;font-size:30px;font-weight:800}.hero p{margin:0;color:#fff;opacity:.92}
   main{max-width:760px;margin:-22px auto 60px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
   .toggle{display:flex;gap:8px;margin:0 0 18px}
   .toggle button{border:1px solid var(--line);background:#fff;color:var(--text);padding:6px 14px;border-radius:999px;font-size:14px;cursor:pointer}
@@ -36,8 +36,14 @@
       <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11h.5A1.5 1.5 0 0 1 21 12.5V17a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H6v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4.5A1.5 1.5 0 0 1 4.5 11H5zm2.2 0h9.6l-1-3H8.2l-1 3zM7 14.5A1.25 1.25 0 1 0 7 12a1.25 1.25 0 0 0 0 2.5zm10 0A1.25 1.25 0 1 0 17 12a1.25 1.25 0 0 0 0 2.5z"/></svg>
       KyAuto
     </div>
-    <h1>Support</h1>
-    <p>We're here to help.</p>
+    <div class="lang" id="hero-en">
+      <h1>Support</h1>
+      <p>We're here to help.</p>
+    </div>
+    <div class="lang" id="hero-pt" hidden>
+      <h1>Suporte</h1>
+      <p>Estamos aqui para ajudar.</p>
+    </div>
   </div>
 </header>
 
@@ -48,22 +54,20 @@
   </div>
 
   <div class="contact">
-    📧 <strong>Contact:</strong> <a href="mailto:bertini.b@icloud.com">bertini.b@icloud.com</a>
-    — <span class="lang" id="resp-en">we usually reply within 48 hours.</span>
-    <span class="lang" id="resp-pt" hidden>normalmente respondemos em até 48 horas.</span>
+    📧 <span class="lang" id="resp-en"><strong>Contact:</strong> <a href="mailto:bertini.b@icloud.com">bertini.b@icloud.com</a>. We usually reply within 48 hours.</span>
+    <span class="lang" id="resp-pt" hidden><strong>Contato:</strong> <a href="mailto:bertini.b@icloud.com">bertini.b@icloud.com</a>. Normalmente respondemos em até 48 horas.</span>
   </div>
 
   <!-- ENGLISH -->
   <section class="lang" id="lang-en">
     <h2>Frequently asked questions</h2>
 
-    <details><summary>Is my data safe? Where is it stored?</summary>
-      <p>Yes. KyAuto is 100% offline. Everything is stored only on your iPhone, encrypted. No accounts,
-         no cloud of ours, no tracking. See the <a href="../privacy/">Privacy Policy</a>.</p></details>
+    <details><summary>Where is my data stored?</summary>
+      <p>Your records are stored on your iPhone, encrypted. No account, no server of ours, no tracking. They leave it only in a backup or file you share, a date you copy to Calendar, a sync you start or the iPhone's own backup. The map of a trip is drawn by Apple Maps, which receives the area shown. See the <a href="../privacy/">Privacy Policy</a>.</p></details>
 
     <details><summary>How do I restore my purchase?</summary>
       <p>Open <strong>Settings → Restore purchases</strong> inside the app. Purchases and subscriptions
-         are tied to your Apple ID, so they restore on any device signed in with the same account.</p></details>
+         are tied to your Apple Account, so they restore on any device signed in with the same account.</p></details>
 
     <details><summary>How do I cancel my subscription?</summary>
       <p>Subscriptions are managed by Apple: open the <strong>App Store</strong> → tap your photo →
@@ -71,29 +75,27 @@
          current period.</p></details>
 
     <details><summary>What does the free version include?</summary>
-      <p>A full dashboard, 1 vehicle, 20 maintenance records, 30 fuel-ups and 5 documents. Pro removes the
-         limits and adds reports, forecast, PDF export, CSV export and import, and multiple drivers.
-         Backup, restore and the car-loan tracking are free.</p></details>
+      <p>1 vehicle, 30 fill-ups and 5 documents, with unlimited services, expenses and reminders, the maintenance plan, the car loan, the year in review, backup and restore. Pro removes the limits and adds reports, cost of ownership, PDF and CSV export, multiple drivers, Work and Trips, the assistant (on iPhone models that run Apple Intelligence, with iOS 26 or later) and the sync with a nearby iPhone (Pro on both iPhones).</p></details>
 
     <details><summary>How do I back up or move my data?</summary>
-      <p><strong>Settings → Backup → Export</strong> creates a file you can save to iCloud Drive
-         or Files, and <strong>Restore</strong> imports it on another device.</p></details>
+      <p><strong>Settings → Backup → Export everything</strong> creates a file you can save to iCloud Drive
+         or Files, and <strong>Restore from a file</strong> imports it on another device.</p></details>
 
     <details><summary>Which units and currency does it use?</summary>
-      <p>It adapts to your region automatically (km/L or mi/gal, and your local currency). You can force
+      <p>It adapts to your region automatically (km/L, L/100 km or mpg, and your local currency). You can force
          metric or imperial in <strong>Settings → Units</strong>.</p></details>
 
     <details><summary>Does it work in other languages?</summary>
-      <p>Yes — English and Portuguese (Brazil), selected automatically by your device language.</p></details>
+      <p>Yes: English, Portuguese (Brazil), Spanish, French, German, Italian and Japanese, chosen by your iPhone's language.</p></details>
 
     <details><summary>How do I export a PDF report?</summary>
-      <p>Open <strong>Reports → Export PDF…</strong> (Pro). Choose exactly what to include — financial summary,
-         category breakdown, consumption, and maintenance/fuel/cost history — and optionally attach all your
+      <p>Open <strong>Reports → Export PDF…</strong> (Pro). Choose exactly what to include: financial summary,
+         category breakdown, consumption, and maintenance/fuel/cost history, and optionally attach all your
          documents (photos and PDFs) on the following pages. Quick presets: Complete, Financial, Resale.</p></details>
 
-    <details><summary>Can I attach the invoice/quote to a maintenance?</summary>
-      <p>Yes. When adding or editing a maintenance record, tap <strong>Attach invoice / quote</strong> to add one
-         or more files or photos. They are saved encrypted and also appear in the Documents tab under a
+    <details><summary>Can I attach the invoice/quote to a maintenance record?</summary>
+      <p>Yes. When adding or editing a maintenance record, tap <strong>Attach NF/quote</strong> to add one
+         or more files or photos. They are saved encrypted and also appear in Documents, on Home, under a
          “Maintenance / date / type” folder.</p></details>
   </section>
 
@@ -101,53 +103,50 @@
   <section class="lang" id="lang-pt" hidden>
     <h2>Perguntas frequentes</h2>
 
-    <details><summary>Meus dados estão seguros? Onde ficam?</summary>
-      <p>Sim. O KyAuto é 100% offline. Tudo fica só no seu iPhone, criptografado. Sem contas, sem nuvem
-         nossa, sem rastreamento. Veja a <a href="../privacy/">Política de Privacidade</a>.</p></details>
+    <details><summary>Onde ficam os meus dados?</summary>
+      <p>Os seus registros ficam no seu iPhone, criptografados. Sem conta, sem servidor nosso, sem rastreamento. Eles só saem em um backup ou arquivo que você compartilha, em uma data que você copia para o Calendário, em uma sincronização que você inicia ou no backup do próprio iPhone. O mapa de uma viagem é desenhado pelo Mapas da Apple, que recebe a área mostrada. Veja a <a href="../privacy/">Política de Privacidade</a>.</p></details>
 
     <details><summary>Como restauro minha compra?</summary>
       <p>Abra <strong>Ajustes → Restaurar compras</strong> dentro do app. Compras e assinaturas ficam
-         vinculadas ao seu Apple ID e são restauradas em qualquer aparelho com a mesma conta.</p></details>
+         vinculadas à sua Conta Apple e são restauradas em qualquer aparelho com a mesma conta.</p></details>
 
     <details><summary>Como cancelo a assinatura?</summary>
       <p>As assinaturas são gerenciadas pela Apple: abra a <strong>App Store</strong> → toque na sua foto →
          <strong>Assinaturas</strong> → KyAuto → Cancelar. O acesso continua até o fim do período atual.</p></details>
 
     <details><summary>O que a versão gratuita inclui?</summary>
-      <p>Dashboard completo, 1 veículo, 20 manutenções, 30 abastecimentos, 5 documentos, o financiamento
-         inteiro e backup e restauração. O Pro tira os limites e adiciona relatórios, previsão, exportação
-         em PDF e exportação e importação de CSV, além de múltiplos condutores.</p></details>
+      <p>1 veículo, 30 abastecimentos e 5 documentos, com manutenções, gastos e lembretes ilimitados, o plano de manutenção, o financiamento, a retrospectiva do ano, backup e restauração. O Pro tira os limites e adiciona relatórios, custo total do veículo, exportação em PDF e CSV, múltiplos condutores, Trabalho e Viagens, o assistente (nos modelos de iPhone com Apple Intelligence, com iOS 26 ou posterior) e a sincronização com um iPhone por perto (Pro nos dois iPhones).</p></details>
 
     <details><summary>Como faço backup ou movo meus dados?</summary>
-      <p><strong>Ajustes → Backup → Exportar</strong> gera um arquivo para salvar no iCloud Drive ou
-         Arquivos, e <strong>Restaurar</strong> importa em outro aparelho.</p></details>
+      <p><strong>Ajustes → Backup → Exportar tudo</strong> gera um arquivo para salvar no iCloud Drive ou
+         Arquivos, e <strong>Restaurar de um arquivo</strong> importa em outro aparelho.</p></details>
 
     <details><summary>Quais unidades e moeda usa?</summary>
-      <p>Adapta-se à sua região automaticamente (km/L ou mi/gal e a moeda local). Você pode forçar métrico
+      <p>Adapta-se à sua região automaticamente (km/L, L/100 km ou mpg e a moeda local). Você pode forçar métrico
          ou imperial em <strong>Ajustes → Unidades</strong>.</p></details>
 
     <details><summary>Funciona em outros idiomas?</summary>
-      <p>Sim — Inglês e Português (Brasil), escolhidos automaticamente pelo idioma do aparelho.</p></details>
+      <p>Sim: português (Brasil), inglês, espanhol, francês, alemão, italiano e japonês, escolhidos pelo idioma do iPhone.</p></details>
 
     <details><summary>Como exporto um relatório em PDF?</summary>
-      <p>Abra <strong>Relatórios → Exportar PDF…</strong> (Pro). Escolha exatamente o que incluir — resumo
-         financeiro, detalhamento por categoria, consumo e histórico de manutenções/abastecimentos/custos — e,
+      <p>Abra <strong>Relatórios → Exportar PDF…</strong> (Pro). Escolha exatamente o que incluir: resumo
+         financeiro, detalhamento por categoria, consumo e histórico de manutenções/abastecimentos/custos, e,
          se quiser, anexe todos os seus documentos (fotos e PDFs) nas páginas seguintes. Predefinições:
          Completo, Financeiro, Revenda.</p></details>
 
     <details><summary>Posso anexar a NF/orçamento a uma manutenção?</summary>
-      <p>Sim. Ao adicionar ou editar uma manutenção, toque em <strong>Anexar NF / orçamento</strong> para incluir
-         um ou mais arquivos ou fotos. Eles ficam criptografados e também aparecem na aba Documentos, numa
+      <p>Sim. Ao adicionar ou editar uma manutenção, toque em <strong>Anexar NF/Orçamento</strong> para incluir
+         um ou mais arquivos ou fotos. Eles ficam criptografados e também aparecem em Documentos, no Início, numa
          pasta “Manutenção / data / tipo”.</p></details>
   </section>
 </main>
 
-<footer>© 2026 KyAuto · <a href="../">Home</a> · <a href="../privacy/">Privacy</a></footer>
+<footer>© 2026 KyAuto · <span class="lang" id="foot-en"><a href="../">Home</a> · <a href="../privacy/">Privacy</a></span><span class="lang" id="foot-pt" hidden><a href="../">Início</a> · <a href="../privacy/">Privacidade</a></span></footer>
 
 <script>
   function setLang(l){
-    document.querySelectorAll('#lang-en,#resp-en').forEach(e=>e.hidden=(l!=='en'));
-    document.querySelectorAll('#lang-pt,#resp-pt').forEach(e=>e.hidden=(l!=='pt'));
+    document.querySelectorAll('#lang-en,#resp-en,#hero-en,#foot-en').forEach(e=>e.hidden=(l!=='en'));
+    document.querySelectorAll('#lang-pt,#resp-pt,#hero-pt,#foot-pt').forEach(e=>e.hidden=(l!=='pt'));
     document.getElementById('btn-en').classList.toggle('active', l==='en');
     document.getElementById('btn-pt').classList.toggle('active', l==='pt');
     document.documentElement.lang = l==='pt' ? 'pt-BR' : 'en';
